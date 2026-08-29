@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heladería Artesanal | Sabores Únicos</title>
+    <!-- Importando tipografía moderna de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Link para instalar a pantalla -->
+    <link rel="manifest" href="instalar/manifest.json">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="logo">🍦 Helados Delicia</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sabores">Sabores</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="hamburger">☰</div>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <header id="inicio" class="hero">
+        <h1>El auténtico sabor artesanal</h1>
+        <p>Elaborados con ingredientes 100% naturales, amor y mucha creatividad. Descubre la magia en cada cucharada.</p>
+        <a href="#sabores" class="btn">Ver Sabores</a>
+    </header>
+
+    <!-- Sección Sabores -->
+    <section id="sabores">
+        <h2 class="section-title">Nuestros Sabores</h2>
+        <div class="sabores-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1558500642-f87c9bc3c2d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Helado de Fresa">
+                <div class="card-content">
+                    <h3>Fresa Silvestre</h3>
+                    <p>Cremoso helado con trozos de fresas frescas y un toque de crema.</p>
+                    <div class="price">Bs. 15.00</div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c8a9e9cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Helado de Vainilla">
+                <div class="card-content">
+                    <h3>Vainilla de Madagascar</h3>
+                    <p>Clásico e inigualable. Preparado con vainas de vainilla auténtica.</p>
+                    <div class="price">Bs. 12.00</div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Helado de Chocolate">
+                <div class="card-content">
+                    <h3>Doble Chocolate</h3>
+                    <p>Para los amantes del cacao. Cacao al 70% con chispas oscuras.</p>
+                    <div class="price">Bs. 18.00</div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Helado de Menta">
+                <div class="card-content">
+                    <h3>Menta Granizada</h3>
+                    <p>Refrescante sabor a menta natural con trocitos de chocolate crujiente.</p>
+                    <div class="price">Bs. 15.00</div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1580915411954-282cb1b0d780?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Dulce de Leche">
+                <div class="card-content">
+                    <h3>Dulce de Leche</h3>
+                    <p>Elaborado con leche de campo y un suave veteado de caramelo artesanal.</p>
+                    <div class="price">Bs. 16.00</div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Sabor Tropical">
+                <div class="card-content">
+                    <h3>Delicia de Achachairú</h3>
+                    <p>Un sabor tropical único con la acidez perfecta de nuestra región.</p>
+                    <div class="price">Bs. 15.00</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros">
+        <h2 class="section-title">Nuestra Historia</h2>
+        <div class="nosotros-content">
+            <p>Nacimos con la idea de llevar felicidad en formato de helado. Cada receta que creamos en nuestro laboratorio es el resultado de la mezcla perfecta entre técnicas tradicionales y la mejor tecnología. No utilizamos conservantes artificiales ni saborizantes; creemos fielmente que la naturaleza ya nos brinda los mejores sabores.</p>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto">
+        <h2 class="section-title">Contáctanos</h2>
+        <div class="contacto-container">
+            <form id="formulario-contacto">
+                <div class="form-group">
+                    <input type="text" id="nombre" placeholder="Tu Nombre Completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Tu Correo Electrónico" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="mensaje" placeholder="¿En qué te podemos ayudar?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>🍦 Helados Delicia</strong></p>
+        <p>📍 Municipio de Pailón, Santa Cruz - Bolivia</p>
+        <p>⏰ Horario: Lunes a Domingo - 10:00 AM a 22:00 PM</p>
+        <div class="socials">
+            📱 📸 📘
+        </div>
+        <p style="margin-top: 20px; font-size: 0.8rem;">&copy; 2026 Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+    <!-- script para instalar a pantalla -->
+    <script src="instalar/pwa.js"></script>
+</body>
+</html>
